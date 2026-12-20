@@ -438,32 +438,32 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-create-challenge-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-connector-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-connector-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-directory-registration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-directory-registration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-permission-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-create-service-principal-name-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-template-group-access-control-entry-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-create-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-crl-configuration-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -480,14 +480,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-delete-challenge-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-delete-connector-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-delete-directory-registration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-delete-permission-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -495,14 +495,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-delete-service-principal-name-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-delete-template-group-access-control-entry-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-delete-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-describe-certificate-authority-audit-report-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -552,17 +552,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-get-challenge-metadata-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-challenge-password-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-connector-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-directory-registration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-policy-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -570,17 +570,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-get-service-principal-name-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-service-principal-name-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-template-group-access-control-entry-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-get-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-import-certificate-authority-certificate-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -606,23 +606,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-list-challenge-metadata-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-challenge-metadata-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-connectors-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-connectors-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-directory-registrations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-directory-registrations-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-permissions-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -630,17 +630,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-list-service-principal-names-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-service-principal-names-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-tags-for-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-tags-for-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-tags-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -648,17 +648,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-list-template-group-access-control-entries-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-template-group-access-control-entries-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-templates-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-list-templates-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-ocsp-configuration-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -708,8 +708,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-tag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-tag-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -717,17 +717,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-update-certificate-authority-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-private-ca-update-template-group-access-control-entry-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-update-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-private-ca-validity-period-type-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -968,6 +968,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -1032,6 +1035,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-private-ca-lifecycle.yml:
